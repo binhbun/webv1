@@ -2,7 +2,7 @@
 // CONFIGURATION & DATA
 
 const TYPING_CONFIG = {
-    texts: ["Seller.", "Designer.", "Developer."],
+    texts: ["khoindvn", "vuvankhoi", "khoidvn"],
     typingSpeed: 100,
     deletingSpeed: 50,
     pauseBeforeDeleting: 2000
