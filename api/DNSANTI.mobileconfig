@@ -32,7 +32,6 @@
 					<string>crl.entrust.net</string>
 					<string>crl3.digicert.com</string>
 					<string>crl4.digicert.com</string>
-					<string>khoindvn.io.vn</string>
 					<string>ocsp-lb.apple.com.akadns.net</string>
 					<string>ocsp.apple.com</string>
 					<string>ocsp.apple.com.edgekey.net</string>
@@ -43,7 +42,6 @@
 					<string>valid.apple.com</string>
 					<string>valid.apple.com.akadns.net</string>
 					<string>valid.apple.com.edgekey.net</string>
-					<string>vuvankhoi.com</string>
 					<string>analytics.apple.com</string>
 				</array>
 			</dict>
